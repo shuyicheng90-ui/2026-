@@ -1,0 +1,15 @@
+{
+  "wifi_ssid": "Xiaomi 14 Pro",
+  "wifi_password": "18113154783syc",
+  "pc_ip": "10.150.27.220",
+  "data_port": 8888,
+  "video_port": 8889,
+  "yolo_model": "D:/桌面/农业智能装备/yolov11n_green/weights/best.pt",
+  "dht_sensor": "DHT11",
+  "chassis": "mecanum",
+  "arm_dof": 6,
+  "arm_model": "LeArm PWM",
+  "arm_driver": "PCA9685-16ch",
+  "arm_power": "7.5V 6A",
+  "arm_servos": "LDX-218×2, LDX-335MG×1, LD-1501MG×1, LFD-06×2"
+}
